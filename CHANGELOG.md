@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`e5704de`](https://github.com/stdlib-js/stdlib/commit/e5704de22b5ec87cc17fbe98f9f5c160c6063b22) - **refactor:** use `constants/float64/nan` in `stats/strided/dnanmax` [(#17018)](https://github.com/stdlib-js/stdlib/pull/17018) _(by Aditya Kumar, Philipp Burckhardt)_
 -   [`cb4d2f8`](https://github.com/stdlib-js/stdlib/commit/cb4d2f8660ab48b27f7eaf98699300ad4d000c09) - **bench:** use string interpolation in `stats/strided/dnanmax` [(#10572)](https://github.com/stdlib-js/stdlib/pull/10572) _(by Om-A-osc)_
 
 </details>
@@ -24,9 +25,11 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Aditya Kumar
 -   Om-A-osc
+-   Philipp Burckhardt
 
 </section>
 
